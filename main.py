@@ -22,6 +22,8 @@ def main():
                 print("Бронювань поки немає.")
             for line in format_bookings(entries):
                 print(line)
+        else:
+            print("Оберіть 0, 1 або 2.")
 
 
 if __name__ == "__main__":

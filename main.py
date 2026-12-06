@@ -3,6 +3,7 @@ from register import add_booking, format_bookings
 
 
 def main():
+    print("Журнал бронювань")
     entries = []
     while True:
         choice = input("1 — додати, 2 — список, 0 — вихід: ").strip()

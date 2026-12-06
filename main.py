@@ -15,6 +15,7 @@ def main():
             name = input("Ім’я: ")
             try:
                 add_booking(entries, make_booking(room, slot, name))
+                print("Бронювання додано.")
             except ValueError as error:
                 print(error)
         elif choice == "2":

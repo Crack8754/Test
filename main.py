@@ -17,6 +17,8 @@ def main():
             except ValueError as error:
                 print(error)
         elif choice == "2":
+            if not entries:
+                print("Бронювань поки немає.")
             for line in format_bookings(entries):
                 print(line)
 
